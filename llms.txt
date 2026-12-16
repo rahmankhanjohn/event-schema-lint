@@ -49,4 +49,4 @@ Checks event schema files (JSON, YAML, Avro) for:
 ## Related
 
 - Article 28: "Event-Driven: It Is Not Just Kafka"
-- XERJ Corpus Hub: not yet selected
+- XERJ Corpus Hub: corpus live on the hub, whole repository at a pinned commit, agreed 2026-10-30
